@@ -1,0 +1,5 @@
+requests>=2.31.0
+phonenumbers>=8.13.0
+Pillow>=10.0.0
+telethon>=1.36.0
+python-telegram-bot>=21.0

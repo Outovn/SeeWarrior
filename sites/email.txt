@@ -1,0 +1,8 @@
+https://haveibeenpwned.com/
+https://epieos.com/
+https://en.gravatar.com/
+https://www.google.com/search?q="{target}"
+https://www.google.com/search?q=site:github.com+"{target}"
+https://www.google.com/search?q=site:pastebin.com+"{target}"
+https://grep.app/search?q={target}
+https://cavalier.hudsonrock.com/

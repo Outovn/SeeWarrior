@@ -1,0 +1,8 @@
+https://t.me/{target}
+https://www.tiktok.com/@{target}
+https://www.instagram.com/{target}/
+https://x.com/{target}
+https://vk.com/{target}
+https://www.youtube.com/@{target}
+https://www.google.com/search?q=site:t.me+"{target}"
+https://www.google.com/search?q=site:tiktok.com+"{target}"

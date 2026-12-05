@@ -1,0 +1,10 @@
+https://opencorporates.com/companies?q={target}
+https://search.gleif.org/#/search/simpleSearch/{target}
+https://www.sec.gov/edgar/searchedgar/companysearch
+https://www.google.com/search?q="{target}"+site:linkedin.com/company
+https://offshoreleaks.icij.org/search?q={target}
+https://aleph.occrp.org/search?q={target}
+https://find-and-update.company-information.service.gov.uk/search?q={target}
+https://sanctionssearch.ofac.treas.gov/
+https://www.sanctionsmap.eu/
+https://patents.google.com/?assignee={target}

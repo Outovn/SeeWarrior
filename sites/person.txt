@@ -1,0 +1,12 @@
+https://www.opensanctions.org/search/?q={target}
+https://www.interpol.int/How-we-work/Notices/Red-Notices/View-Red-Notices
+https://www.wikidata.org/w/index.php?search={target}
+https://orcid.org/orcid-search/search?searchQuery={target}
+https://www.google.com/search?q="{target}"
+https://yandex.ru/search/?text="{target}"
+https://zachestnyibiznes.ru/search?query={target}
+https://sudact.ru/regular/doc/?regular-txt={target}
+https://offshoreleaks.icij.org/search?q={target}
+https://aleph.occrp.org/search?q={target}
+https://sanctionssearch.ofac.treas.gov/
+https://www.sanctionsmap.eu/

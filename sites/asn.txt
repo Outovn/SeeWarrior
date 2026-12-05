@@ -1,0 +1,5 @@
+https://bgpview.io/asn/{target}
+https://stat.ripe.net/app/launchpad/{target}
+https://bgp.he.net/{target}
+https://peeringdb.com/search?q={target}
+https://radar.cloudflare.com/traffic/{target}

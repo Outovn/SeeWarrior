@@ -1,0 +1,4 @@
+https://www.virustotal.com/gui/file/{target}
+https://bazaar.abuse.ch/browse.php?search={target}
+https://hybrid-analysis.com/search?query={target}
+https://opentip.kaspersky.com/{target}

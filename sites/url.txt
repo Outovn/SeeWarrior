@@ -1,0 +1,7 @@
+https://urlscan.io/
+https://www.virustotal.com/gui/home/url
+https://web.archive.org/web/*/{target}
+https://checkphish.ai/
+https://openphish.com/
+https://threatfox.abuse.ch/browse.php?search=ioc%3A{target}
+https://urlhaus.abuse.ch/

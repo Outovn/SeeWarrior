@@ -1,0 +1,8 @@
+https://github.com/sundowndev/phoneinfoga
+https://numverify.com/
+https://www.google.com/search?q="{target}"
+https://www.google.com/search?q=site:t.me+"{target}"
+https://www.google.com/search?q=site:facebook.com+"{target}"
+https://www.google.com/search?q=site:linkedin.com+"{target}"
+https://www.google.com/search?q=site:instagram.com+"{target}"
+https://www.google.com/search?q="{target}"+spam+OR+scam

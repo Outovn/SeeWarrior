@@ -1,0 +1,6 @@
+https://www.marinetraffic.com/en/ais/details/ships/mmsi:{target}
+https://www.vesselfinder.com/vessels?name={target}
+https://www.myshiptracking.com/
+https://www.equasis.org/
+https://globalfishingwatch.org/map
+https://www.aishub.net/

@@ -1,0 +1,25 @@
+{
+  "max_workers": 12,
+  "request_timeout_sec": 10,
+  "user_agent": "SeeWarrior/0.1 (Alpha)",
+  "api_keys": {
+    "shodan": "",
+    "censys_id": "",
+    "censys_secret": "",
+    "securitytrails": "",
+    "whoisxml": "",
+    "virustotal": "",
+    "uk_companies_house": "",
+    "opencorporates": "",
+    "nasa_firms": ""
+  },
+  "telegram": {
+    "bot_token": "",
+    "owner_chat_id": "",
+    "api_id": "",
+    "api_hash": "",
+    "session_name": ",SeeSession",
+    "target_channel": "https://t.me/OFEosint",
+    "priority_post": "https://t.me/OFEosint/36"
+  }
+}

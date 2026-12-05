@@ -1,0 +1,7 @@
+https://etherscan.io/address/{target}
+https://mempool.space/address/{target}
+https://www.blockchain.com/explorer/search?search={target}
+https://blockchair.com/search?q={target}
+https://tronscan.org/#/address/{target}
+https://solscan.io/account/{target}
+https://tonviewer.com/{target}

@@ -1,0 +1,5 @@
+https://nvd.nist.gov/vuln/detail/{target}
+https://cve.mitre.org/cgi-bin/cvename.cgi?name={target}
+https://www.cvedetails.com/cve/{target}/
+https://github.com/advisories?query={target}
+https://vulners.com/search?query={target}

@@ -1,0 +1,9 @@
+{
+  "_comment": "Map Telegram bot usernames (without @) to interaction templates.",
+  "default": {
+    "start_command": "/start",
+    "query_template": "{target}",
+    "wait_seconds": 4,
+    "enabled": true
+  }
+}

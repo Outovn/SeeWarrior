@@ -1,0 +1,5 @@
+https://globe.adsbexchange.com/?icao={target}
+https://www.flightradar24.com/{target}
+https://www.flightaware.com/live/flight/{target}
+https://opensky-network.org/
+https://www.planespotters.net/
