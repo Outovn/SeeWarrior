@@ -1,6 +1,7 @@
 # SeeWarrior OSINT Suite
 **Creator:** @outovn
 **Telegram Channel:** https://t.me/SeeWarrTool
+**Telegram Bot (With API):** https://t.me/SeeWarriorBor
 Modular, AI-native Open-Source Intelligence (OSINT) Analyst Workbench featuring **20 categories**, **94 automated & forensic plugins**, **221 curated public OSINT site pivots**, a **recursive multi-hop Knowledge Graph with anti-homonym weighting**, **chronological OSINT timeline & cross-target overlap detection**, standalone interactive **HTML Workbench**, **Obsidian Graph Vault (`.zip`)**, **GraphML / CSV / IoC exports**, numbered `reports/<N>/` folders with unified dossiers, CLI filters (`--only-found`, `--min-confidence`, `--include-tools`, `--list-tools`, `--doctor`), and an interactive Telegram bot (`/see`, `/last`, `/help`). See [Thank.md](Thank.md) for donor OSINT repositories.
 
 ## Quick Start
