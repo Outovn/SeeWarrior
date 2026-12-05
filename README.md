@@ -14,16 +14,12 @@ Modular, AI-native Open-Source Intelligence (OSINT) Analyst Workbench featuring 
 
 ![Example 1](https://raw.githubusercontent.com/Outovn/SeeWarrior/main/examples/IMG_20261205_211519_433.jpg)
 *Example 1*
-```[span_1](start_span)[span_1](end_span)
 
 ![Example 2](https://raw.githubusercontent.com/Outovn/SeeWarrior/main/examples/IMG_20261205_211521_046.jpg)
 *Example 2*
-```[span_2](start_span)[span_2](end_span)
 
 ![Example 3](https://raw.githubusercontent.com/Outovn/SeeWarrior/main/examples/IMG_20261205_211521_651.jpg)
 *Example 3*
-```[span_3](start_span)[span_3](end_span)
-
 
 ## Quick Start
 ```bash
